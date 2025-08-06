@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind 2nd Post</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="bg-[#EEE]">
+    <nav class="fixed flex flex-col justify-between min-h-screen py-3 px-2 text-gray-500 shadow">
+        <div class="flex flex-col justify-center gap-3 items-center">
+            <div class="bg-black text-white px-[2px] py-[2px] rounded-[7px]">
+                <svg class="w-6 rotate-45" fill="#ffffff" id="Layer_1" data-name="Layer 1"
+                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" stroke="currentColor">
+                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                    <g id="SVGRepo_iconCarrier">
+                        <path class="cls-1"
+                            d="M6.5,11A1.5,1.5,0,1,1,5,9.5,1.5,1.5,0,0,1,6.5,11ZM5,3.5A1.5,1.5,0,1,0,6.5,5,1.5,1.5,0,0,0,5,3.5ZM12.5,11A1.5,1.5,0,1,1,11,9.5,1.5,1.5,0,0,1,12.5,11ZM11,3.5A1.5,1.5,0,1,0,12.5,5,1.5,1.5,0,0,0,11,3.5Z">
+                        </path>
+                    </g>
+                </svg>
+            </div> <!-- company logo -->
+
+            <div class="bg-[#fff] rounded-[7px] p-[2px]">
+                <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                </svg>
+            </div> <!-- add icon -->
+
+            <nav class="flex flex-col gap-2">
+                <div>
+                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                    </svg>
+                </div> <!-- search icon -->
+                <div>
+                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+                    </svg>
+                </div> <!-- home iconn -->
+                <div>
+                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z" />
+                    </svg>
+
+                </div> <!-- folder icon -->
+                <div>
+                    <!-- Heroicons: Arrow Path Rounded Clock Icon (Recent/History Style) -->
+                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 6v6h4.5M3 12a9 9 0 1018 0 9 9 0 00-18 0z" />
+                    </svg>
+
+                </div> <!-- recent icon -->
+            </nav> <!-- nav icons -->
+
+            <!-- dotted horizontal rule -->
+            <div>
+                <hr class="border-[1px] border-dotted w-7 border-gray-300">
+            </div>
+        </div> <!-- top part -->
+        <div class="flex flex-col justify-center gap-3 items-center">
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M10.343 3.94c.09-.542.56-.94 1.11-.94h1.093c.55 0 1.02.398 1.11.94l.149.894c.07.424.384.764.78.93.398.164.855.142 1.205-.108l.737-.527a1.125 1.125 0 0 1 1.45.12l.773.774c.39.389.44 1.002.12 1.45l-.527.737c-.25.35-.272.806-.107 1.204.165.397.505.71.93.78l.893.15c.543.09.94.559.94 1.109v1.094c0 .55-.397 1.02-.94 1.11l-.894.149c-.424.07-.764.383-.929.78-.165.398-.143.854.107 1.204l.527.738c.32.447.269 1.06-.12 1.45l-.774.773a1.125 1.125 0 0 1-1.449.12l-.738-.527c-.35-.25-.806-.272-1.203-.107-.398.165-.71.505-.781.929l-.149.894c-.09.542-.56.94-1.11.94h-1.094c-.55 0-1.019-.398-1.11-.94l-.148-.894c-.071-.424-.384-.764-.781-.93-.398-.164-.854-.142-1.204.108l-.738.527c-.447.32-1.06.269-1.45-.12l-.773-.774a1.125 1.125 0 0 1-.12-1.45l.527-.737c.25-.35.272-.806.108-1.204-.165-.397-.506-.71-.93-.78l-.894-.15c-.542-.09-.94-.56-.94-1.109v-1.094c0-.55.398-1.02.94-1.11l.894-.149c.424-.07.765-.383.93-.78.165-.398.143-.854-.108-1.204l-.526-.738a1.125 1.125 0 0 1 .12-1.45l.773-.773a1.125 1.125 0 0 1 1.45-.12l.737.527c.35.25.807.272 1.204.107.397-.165.71-.505.78-.929l.15-.894Z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                </svg>
+            </div><!-- settings icon-->
+
+            <!-- dotted horizontal rule -->
+            <div>
+                <hr class="border border-dotted w-10 border-gray-300">
+            </div>
+
+            <div class="w-10 rounded-full overflow-hidden">
+                <img src="src/img/Screenshot_20250725-213718~2.png" alt="profile icon">
+            </div> <!-- profile icon -->
+        </div>
+    </nav>
+    <section class="flex justify-center items-center min-h-screen ">
+        <section class="w-[55%] flex flex-col justify-between">
+            <header class="flex flex-col gap-2">
+                <div class="flex">
+                    <h1
+                        class="bg-[linear-gradient(90deg,_rgba(5,5,6,1),_#903679,_#783197,_#523bd9)] text-5xl font-semibold tracking-tight text-transparent bg-clip-text">
+                        Hi there, John<br>What would you like to know?
+                    </h1>
+                </div>
+
+                <div class="text-gray-400 font-medium">Use one of the most common prompts <br> below or use you own to
+                    begin</div>
+            </header>
+
+            <main>
+
+
+                <!-- common prompts -->
+                <div class="grid grid-cols-4 gap-3 my-4">
+                    <div class="border border-gray-300 p-4 rounded-2xl flex flex-col justify-between gap-7">
+                        <div class="text-sm font-medium">Write a to-do list for a personal project or task</div>
+                        <div class="text-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" />
+                            </svg>
+                        </div> <!-- icon -->
+                    </div>
+
+                    <div class="border border-gray-300 p-4 rounded-2xl flex flex-col justify-between">
+                        <div class="text-sm font-medium">Generate an email to reply to a job offer</div>
+                        <div class="text-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                            </svg>
+                        </div> <!-- icon -->
+                    </div>
+
+                    <div class="border border-gray-300 p-4 rounded-2xl flex flex-col justify-between">
+                        <div class="text-sm font-medium">Summarise this article or text for me in one paragraph</div>
+                        <div class="text-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 0 1-.825-.242m9.345-8.334a2.126 2.126 0 0 0-.476-.095 48.64 48.64 0 0 0-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0 0 11.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" />
+                            </svg>
+                        </div> <!-- icon -->
+                    </div>
+
+                    <div class="border border-gray-300 p-4 rounded-2xl flex flex-col justify-between">
+                        <div class="text-sm font-medium">How does AI work in a technical capacity</div>
+                        <div class="text-gray-700">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M10.5 6h9.75M10.5 6a1.5 1.5 0 1 1-3 0m3 0a1.5 1.5 0 1 0-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m-9.75 0h9.75" />
+                            </svg>
+                        </div> <!-- icon -->
+                    </div>
+                </div>
+
+                <!-- refresh prompts -->
+                <div class="flex gap-2 items-center">
+                    <div class="text-gray-700">
+                        <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                            stroke-width="1.5" stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+                        </svg>
+                    </div> <!-- icon -->
+                    <div class="text-sm text-gray-700">Refresh Prompts</div>
+                </div>
+
+                <form action="get" class="container w-full bg-[#fff] py-3 px-4 rounded-2xl flex flex-col mt-8">
+                    <div class="flex w-full">
+                        <textarea name="prompt" id="prompt" placeholder="Ask whatever you want..."
+                            class="placeholder:text-gray-900 placeholder:font-medium resize-none w-full h-25 focus:outline-none"></textarea>
+                        <div>
+                            <div class="text-sm font-medium bg-gray-100 flex gap-1 rounded-full items-center px-2 py-2">
+                                <div class="w-5 h-5 bg-gray-900 text-white rounded-full">
+                                    <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                        viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M12 4.5v15m7.5-7.5h-15" />
+                                    </svg>
+                                </div> <!-- icon -->
+                                <div>
+                                    <a href="#" class="text-nowrap">All Web</a>
+                                </div>
+                                <div class="rotate-90 text-gray-500">
+                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 5l7 7-7 7" />
+                                    </svg>
+                                </div> <!-- icon -->
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="text-gray-500 text-sm flex justify-between items-center">
+                        <div class="flex gap-3">
+                            <div class="flex gap-1">
+                                <div>
+                                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                        stroke-width="1.5" stroke="currentColor" class="size-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                                    </svg>
+                                </div> <!-- icon -->
+                                <div>Add Attachment</div>
+                            </div>
+                            <div class="flex gap-1">
+                                <div>
+                                    <svg class="w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                        stroke-width="1.5" stroke="currentColor" class="size-6">
+                                        <path stroke-linecap="round" stroke-linejoin="round"
+                                            d="m2.25 15.75 5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" />
+                                    </svg>
+                                </div> <!-- icon -->
+                                <div>Use Image</div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-2 items-center">
+                            <div>0/1000</div>
+                            <div
+                                class="border border-[#391da8] bg-[linear-gradient(#664cca,_#563cb7)] rounded-[7px] p-1">
+                                <svg class="w-4 text-white" xmlns="http://www.w3.org/2000/svg" fill="none"
+                                    viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+
+            </main>
+        </section>
+    </section>
+</body>
+
+</html>
